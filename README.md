@@ -1,6 +1,6 @@
 # Menu Integrado para Claude
 
-Plugin do Claude para análise operacional, atualização do cardápio, criação de cupons, mensagens e templates de impressão Liquid, posts no Instagram e anúncios do Menu Integrado.
+Plugin do Claude para análise operacional, atualização do cardápio, criação de cupons e promoções de fidelidade, mensagens e templates de impressão Liquid, posts no Instagram e anúncios do Menu Integrado.
 
 ## Instalação pelo diretório do Claude
 

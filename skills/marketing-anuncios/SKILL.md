@@ -1,15 +1,22 @@
 ---
 name: marketing-anuncios
-description: Crie cupons e campanhas de anúncios no Menu Integrado. Use quando o usuário pedir explicitamente para criar um cupom ou anúncio.
+description: Crie cupons, promoções de fidelidade e campanhas de anúncios no Menu Integrado. Use quando o usuário pedir explicitamente para criar uma dessas ações.
 ---
 
-# Marketing: cupons e anúncios
+# Marketing: cupons, promoções e anúncios
 
 ## Cupons
 
 1. Identifique a unidade. Se não estiver clara, use `list_restaurants` e peça que o usuário escolha.
 2. Para criar um cupom, obtenha o código e o tipo de desconto: valor fixo, percentual ou frete grátis. Pergunte pelos dados obrigatórios que faltarem; não invente códigos ou valores. Sem validade, o cupom não expira. Sem pedido mínimo informado, o pedido mínimo é zero.
 3. `create_coupon` exige `mcp:write` e um plano com acesso a marketing. Confirme a criação e informe os parâmetros retornados.
+
+## Promoções de fidelidade
+
+1. Identifique a unidade. Se não estiver clara, use `list_restaurants` e peça que o usuário escolha.
+2. Antes de criar a promoção, obtenha o nome, uma meta (quantidade de pedidos, valor acumulado ou ambas) e a recompensa (valor fixo, percentual ou frete grátis). Quando as duas metas forem informadas, ambas precisarão ser atingidas. Pergunte pelos dados que faltarem; não invente metas ou recompensas.
+3. Informe a validade ou restrições somente quando o usuário as solicitar. Sem validade, a promoção não expira.
+4. `create_promotion` exige `mcp:write` e um plano com acesso a marketing. Confirme a meta e a recompensa na resposta.
 
 ## Anúncios
 
