@@ -1,10 +1,14 @@
 # Menu Integrado para Claude
 
-Plugin do Claude para análise operacional, vendas, clientes, avaliações, estoque, iFood, catálogo, histórico de produtos, mensagens e templates de impressão Liquid, posts no Instagram e anúncios do Menu Integrado.
+Plugin do Claude para análise operacional, atualização do cardápio, criação de cupons, mensagens e templates de impressão Liquid, posts no Instagram e anúncios do Menu Integrado.
+
+## Instalação pelo diretório do Claude
+
+O plugin pode ser enviado ao diretório público do Claude pelo [portal de submissão](https://claude.ai/directory/manage/new). A listagem é publicada depois da aprovação da Anthropic.
 
 ## Instalação pela biblioteca da organização
 
-O plugin está publicado na biblioteca da organização no Claude e disponível para instalação pelos seus membros.
+O plugin também pode ser publicado na biblioteca da organização no Claude, ficando disponível para seus membros.
 
 1. Acesse o [plugin Menu Integrado no Claude](https://claude.ai/customize/plugins/id/plugin_014ZKLVEGPZCKhfzSWqvftqc) com sua conta da organização.
 2. Instale o plugin e conecte o servidor MCP.
@@ -18,13 +22,7 @@ O plugin está publicado na biblioteca da organização no Claude e disponível 
 4. Depois da instalação, ative o plugin e conecte o servidor MCP.
 5. Autorize sua conta do Menu Integrado pelo OAuth.
 
-## Uso local para desenvolvimento
-
-```text
-claude --plugin-dir /caminho/para/menuintegrado-claude-plugin
-```
-
-Cada cliente deve autenticar sua própria conta. O plugin não concede acesso adicional às lojas.
+Cada cliente autentica sua própria conta. O plugin não concede acesso adicional às lojas.
 
 ## Política de privacidade
 
