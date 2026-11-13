@@ -21,6 +21,7 @@ Não descubra a unidade chamando métricas em todas as unidades. Não trate a pr
 ## Escolha das tools
 
 - Use `get_order_metrics` para um resumo do período sem agrupamento.
+- Use `get_utm_metrics` para consultar pedidos, quantidade e valor total agrupados pelas tags UTM de origem, mídia, campanha, termo e conteúdo. A consulta inclui pedidos não cancelados que tenham `utm_source` preenchida.
 - Use `get_order_metrics_grouped` para evolução por dia, semana, mês, trimestre ou ano, podendo também agrupar por dimensões disponíveis.
 - Use `sales_by_channel` para comparar canais de venda.
 - Use `order_status_summary` para o resumo atual dos pedidos por status.
@@ -37,6 +38,7 @@ Consulte somente as tools necessárias. Para investigar uma queda, comece pela m
 ## Períodos e resposta
 
 - Use `from` e `to` no formato `YYYY-MM-DD`.
+- Para filtrar pedidos por horário local em cada dia do período, passe `from_time` e `to_time` no formato `HH:MM` para `get_order_metrics`; o horário final é exclusivo.
 - Para comparar períodos, repita a mesma tool para cada período.
 - Informe sempre a unidade e o período consultados.
 - Preserve os valores retornados pelo servidor; não estime dados ausentes.
