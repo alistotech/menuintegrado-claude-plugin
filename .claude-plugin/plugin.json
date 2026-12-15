@@ -1,7 +1,7 @@
 {
   "name": "menu-integrado",
   "displayName": "Menu Integrado",
-  "description": "Análises operacionais, atualização de produtos e fichas técnicas, criação de cupons e promoções de fidelidade, mensagens e templates Liquid, posts no Instagram e campanhas de anúncios do Menu Integrado",
+  "description": "Consulta dados operacionais e de catálogo. Com autorização de escrita, atualiza produtos, adiciona, altera e remove itens de fichas técnicas, cadastra e altera insumos, importa movimentações de estoque, cria cupons, promoções, campanhas de anúncios e posts que entram na fila de publicação do Instagram. Consulta variáveis para redigir mensagens e templates Liquid.",
   "version": "2.3.0",
   "author": {
     "name": "Menu Integrado"
