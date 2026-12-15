@@ -1,6 +1,6 @@
 # Menu Integrado para Claude
 
-Plugin do Claude para consultar dados operacionais e de catálogo do Menu Integrado. Com autorização de escrita, pode atualizar produtos, adicionar, alterar e remover itens de fichas técnicas, cadastrar e alterar insumos, importar movimentações de estoque, criar cupons, promoções de fidelidade e campanhas de anúncios, além de criar posts e enfileirar sua publicação no Instagram. Também consulta variáveis para redigir mensagens e templates Liquid; essa consulta não salva alterações.
+Plugin do Claude para consultar dados operacionais, catálogo e anúncios do Menu Integrado. Com as permissões correspondentes, pode criar dashboards, atualizar produtos e insumos, adicionar, alterar e remover itens de fichas técnicas, importar movimentações de estoque e criar cupons, promoções de fidelidade e campanhas de anúncios. Também cria posts e enfileira sua publicação no Instagram. Para anúncios Meta, lista e executa as ferramentas de gerenciamento disponibilizadas pelo MCP oficial da Meta, que podem consultar, alterar e excluir campanhas, anúncios e configurações da conta, conforme as permissões da conexão. A consulta de variáveis Liquid serve para redigir mensagens e templates como rascunhos; não salva essas alterações.
 
 ## Instalação pelo diretório do Claude
 
