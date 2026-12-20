@@ -1,6 +1,6 @@
 ---
-name: analise-operacional
-description: Analise métricas, canais, clientes, estoque, iFood, repasses e documentos fiscais de unidades do Menu Integrado, incluindo retenção de clientes, avaliações, comparações, alertas de estoque e investigação de quedas.
+name: "analise-operacional"
+description: "Analise métricas, canais, clientes, estoque, iFood, repasses e documentos fiscais de unidades do Menu Integrado, incluindo retenção de clientes, avaliações, comparações, alertas de estoque e investigação de quedas."
 ---
 
 # Análise operacional

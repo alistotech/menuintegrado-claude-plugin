@@ -6,5 +6,8 @@
   "author": {
     "name": "Menu Integrado"
   },
-  "homepage": "https://www.menuintegrado.com.br"
+  "homepage": "https://www.menuintegrado.com.br",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.menuintegrado.com.br/privacy",
+  "license": "MIT"
 }

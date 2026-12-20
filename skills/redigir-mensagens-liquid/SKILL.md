@@ -1,6 +1,6 @@
 ---
-name: redigir-mensagens-liquid
-description: Ajude a criar ou revisar mensagens Liquid e templates personalizados de impressão usados no Menu Integrado, consultando as variáveis disponíveis para o contexto correto. Use para mensagens a clientes, pedidos, conversas, promoções ou impressões HTML, ESC/POS e ZPL.
+name: "redigir-mensagens-liquid"
+description: "Ajude a criar ou revisar mensagens Liquid e templates personalizados de impressão usados no Menu Integrado, consultando as variáveis disponíveis para o contexto correto. Use para mensagens a clientes, pedidos, conversas, promoções ou impressões HTML, ESC/POS e ZPL."
 ---
 
 # Redigir mensagens com Liquid

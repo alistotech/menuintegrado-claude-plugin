@@ -1,6 +1,6 @@
 ---
-name: marketing-anuncios
-description: Crie cupons, promoções de fidelidade e campanhas de anúncios no Menu Integrado. Use quando o usuário pedir explicitamente para criar uma dessas ações.
+name: "marketing-anuncios"
+description: "Crie cupons, promoções de fidelidade e campanhas de anúncios no Menu Integrado. Use quando o usuário pedir explicitamente para criar uma dessas ações."
 ---
 
 # Marketing: cupons, promoções e anúncios

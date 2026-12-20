@@ -1,6 +1,6 @@
 ---
-name: marketing-instagram
-description: Crie e publique posts no Instagram de uma unidade pelo MCP do Menu Integrado. Use quando o usuário pedir explicitamente para criar ou publicar um post.
+name: "marketing-instagram"
+description: "Crie e publique posts no Instagram de uma unidade pelo MCP do Menu Integrado. Use quando o usuário pedir explicitamente para criar ou publicar um post."
 ---
 
 # Posts no Instagram

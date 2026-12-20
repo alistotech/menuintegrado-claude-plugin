@@ -1,6 +1,6 @@
 ---
-name: analise-produtos-catalogo
-description: Analise produtos e catálogo do Menu Integrado: cadastro, variações, fichas técnicas, métricas e histórico de vendas, incluindo atualizações solicitadas.
+name: "analise-produtos-catalogo"
+description: "Analise produtos e catálogo do Menu Integrado: cadastro, variações, fichas técnicas, métricas e histórico de vendas, incluindo atualizações solicitadas."
 ---
 
 # Análise de produtos e catálogo
