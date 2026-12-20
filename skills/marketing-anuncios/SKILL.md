@@ -25,6 +25,6 @@ description: "Crie cupons, promoções de fidelidade e campanhas de anúncios no
 1. Identifique a unidade. Se não estiver clara, use `list_restaurants` e peça que o usuário escolha.
 2. Peça as informações que faltarem: nome da campanha, orçamento diário na moeda da conta Meta e, para cada anúncio, nome interno, texto, título, link de destino e imagem.
 3. Não estime nem invente o orçamento diário. O usuário precisa informar o valor.
-4. Gere ou obtenha uma imagem PNG ou JPEG para cada anúncio. Envie cada imagem como data URL Base64, com menos de 30 MB.
+4. Gere ou obtenha uma imagem PNG ou JPEG para cada anúncio. Envie cada imagem no formato aceito pela ferramenta, com menos de 30 MB.
 5. `create_ad` exige `mcp:write` e um plano com acesso a marketing.
 6. Após sucesso, confirme que a campanha foi salva e sua ativação foi enfileirada. Informe que poderá gerar gastos conforme o orçamento diário. Não diga que já está ativa.

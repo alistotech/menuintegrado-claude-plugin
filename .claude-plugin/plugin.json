@@ -2,7 +2,7 @@
   "name": "menu-integrado",
   "displayName": "Menu Integrado",
   "description": "Consulta dados operacionais, catálogo e anúncios. Com as permissões correspondentes, cria dashboards, atualiza produtos e insumos, adiciona, altera e remove itens de fichas técnicas, importa movimentações de estoque, cria cupons, promoções, campanhas de anúncios e posts para publicação; também executa ferramentas oficiais da Meta que podem alterar ou excluir campanhas, anúncios e configurações da conta.",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "author": {
     "name": "Menu Integrado"
   },
